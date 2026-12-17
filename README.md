@@ -59,12 +59,11 @@ rakin  1340   0.1%  ░░░░░░░░░░░░░  Writing documentati
 
 | Project | What it does | Stack | Honest review |
 |---|---|---|---|
-| 🛡️ **[Repo Overwatch](https://github.com/aftabrakinsad)** | A GitHub bot: say *"run overwatch"* and it scans your repo, reports findings, opens issues and fix PRs | Bots · GitHub API · Automation | *"A code reviewer that never sleeps and never says 'LGTM' without reading."* |
-| ✈️ **[Flight Reservation System](https://github.com/aftabrakinsad/flight_reservation_Sys)** | End-to-end flight booking system (UCalgary ENSF 614 term project) | OOP · Design Patterns · SQL | *"Booked 1,000 seats. Overbooked 0. Airlines, take notes."* |
 | 🔐 **[Secret Vault](https://github.com/aftabrakinsad/secret_vault)** | Offline secrets vault: passwords and backup codes with no cloud involved | Offline-first · Encryption | *"My secrets are safe. Even from me, apparently."* |
-| 🎓 **[Abroad Study Consulting](https://github.com/aftabrakinsad/Abroad_Study_Consulting_Next)** | Study-abroad consulting platform, live in production | Next.js · NestJS · Neon (Postgres) · Vercel | *"Full-stack: I broke it in both the front end AND the back end."* |
-| 🌐 **[Portfolio](https://aftabrakinsad.github.io)** | This human, but as a website | HTML · CSS · JS | *"Responsive. Unlike me on Monday mornings."* |
-| 🏏 **Cricket Concord – YYC** | Calgary cricket YouTube channel: highlights, Shorts, and questionable commentary | Video · Storytelling · Pure passion | *"Our strike rate is higher than our upload schedule."* |
+| 🍕 **[Pizza Co. Covert 911](https://github.com/markangeloracca/Pizza_Co_Covert_911)**<br/>[Order](https://order.citysecops.com/) · [Dispatch](https://dispatch.citysecops.com/) · [Responder](https://responder.citysecops.com/) | Team project (UCalgary ENSF 607): an emergency app disguised as a pizza-ordering site. Looks like dinner, works like 911. I built the victim live-location tracking | Live tracking · Web apps · Team project | *"Ordered a pizza. Got a rescue."* |
+| 🎓 **[Abroad Study Consulting](https://github.com/aftabrakinsad/Abroad_Study_Consulting_Next)**<br/>[Live site](https://abroad-study-consulting-next.vercel.app/) | Study-abroad consulting platform, live in production | Next.js · NestJS · Neon (Postgres) · Vercel | *"Full-stack: I broke it in both the front end AND the back end."* |
+| 🌐 **[Portfolio](https://aftabrakinsad.github.io/)** | This human, but as a website | React · Vite · CSS | *"Responsive. Unlike me on Monday mornings."* |
+| 🛡️ **[Repo Overwatch](https://github.com/aftabrakinsad)** | A GitHub bot: say *"run overwatch"* and it scans your repo, reports findings, opens issues and fix PRs | Bots · GitHub API · Automation | *"A code reviewer that never sleeps and never says 'LGTM' without reading."* |
 
 ---
 
